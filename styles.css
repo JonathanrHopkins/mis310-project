@@ -34,7 +34,7 @@ p {
 
 .logo {
     display: block;
-    width: 120px;
+    width: 140px;
     margin: 0 auto 20px auto;
     border: 3px solid navy;
     padding: 5px;
@@ -43,7 +43,7 @@ p {
 
 .poster {
     display: block;
-    max-width: 200px;
+    max-width: 350px;
     width: 100%;
     margin: 0 auto 20px auto;
     border: 3px solid navy;
